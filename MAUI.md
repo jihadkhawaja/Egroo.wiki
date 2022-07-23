@@ -1,5 +1,3 @@
-# MAUI Client with ASP.Net Server
-
 ![Xamarin Chat SignalR Icon](https://github.com/jihadkhawaja/chat-signalr/blob/development-maui/docs/icon.png)
 
 |:warning: WARNING|
