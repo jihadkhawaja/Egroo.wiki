@@ -4,20 +4,22 @@
 |:---------------------------|
 |Don't use this branch for production|
 
-# Requirements
+# Documentation
+
+## Requirements
 - **dotnet 6.0**, You can use [Visual Studio 2022 Preview](https://visualstudio.microsoft.com/vs/preview/) or install [dotnet-6.0 sdk and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - [PostgreSQL (Npgsql)](https://www.postgresql.org/) or your preferred database engine (Required)
 - [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optinal)
 
-# Usage
-## Client
+## Usage
+### Client
 1. Install the MAUI preview package when installing the Visual Studio 2022 Preview
 2. Inside the project apply this command in the developer console in Visual Studio when you first launch the project
 ```
 dotnet restore
 ``` 
 
-## Server
+### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters
 ```
@@ -78,4 +80,4 @@ Add-Migration [your migration name]
 ```
 Update-Database
 ```
-If your database is setup correctly you should find the database along with your models tables added to it.
+_If your database is setup correctly you should find the database along with your models tables added to it._
