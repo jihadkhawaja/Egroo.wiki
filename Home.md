@@ -1,4 +1,4 @@
-![Icon](https://github.com/jihadkhawaja/chat-signalr/raw/mobile-xamarin/docs/icon.png)
+![Icon](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/icon.png)
 
 Welcome to the chat-signalr wiki!
 
