@@ -1,9 +1,3 @@
-![Xamarin Chat SignalR Icon](https://github.com/jihadkhawaja/chat-signalr/blob/development-maui/docs/icon.png)
-
-|:warning: WARNING|
-|:---------------------------|
-|Don't use this branch for production|
-
 # Documentation
 
 ## Requirements
