@@ -17,6 +17,9 @@ dotnet restore
 ```
 3. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/App.xaml.cs#L12)
 
+#### Common Issues
+- If you couldn't deploy the application make you sure you uninstall the old one and then try again and check the deploy option in the build configuration manager.
+
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters
@@ -78,7 +81,6 @@ Add-Migration [your migration name]
 ```
 Update-Database
 ```
-
-If your database is setup correctly you should find the database along with your models tables added to it.
-
-If your database not updating delete your old database and try again otherwise open an issue.
+#### Common Issues
+- If your database is setup correctly you should find the database along with your models tables added to it.
+- If your database not updating delete your old database and try again otherwise open an issue.
