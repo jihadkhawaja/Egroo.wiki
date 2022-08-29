@@ -17,6 +17,10 @@ dotnet restore
 ```
 3. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/App.xaml.cs#L12)
 
+#### Theme
+Refer to [MudBlazor](https://mudblazor.com/customization/overview#variables) for theming documentation.
+You can change it here in the [MainLayout](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Shared/MainLayout.razor#L7)
+
 #### Common Issues
 - If you couldn't deploy the application make you sure you uninstall the old one and then try again and check the deploy option in the build configuration manager.
 - Can't connect on the Android emulator device? Make sure you use your **IPv4 address** instead of "localhost" and **android:usesCleartextTraffic="true"** exist in your android manifest.xml [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Platforms/Android/AndroidManifest.xml#L4)
