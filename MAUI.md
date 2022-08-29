@@ -19,7 +19,7 @@ dotnet restore
 
 #### Theme
 Refer to [MudBlazor](https://mudblazor.com/customization/overview#variables) for theming documentation.
-You can change it here in the [MainLayout](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Shared/MainLayout.razor#L7)
+You can change it in the [MainLayout](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Shared/MainLayout.razor#L7)
 
 #### Common Issues
 - If you couldn't deploy the application make you sure you uninstall the old one and then try again and check the deploy option in the build configuration manager.
