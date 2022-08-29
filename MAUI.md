@@ -21,7 +21,7 @@ dotnet restore
 Refer to [MudBlazor](https://mudblazor.com/) for components documentation.
 
 #### Theme
-Refer to [MudBlazor](https://mudblazor.com/customization/overview#variables) for theming documentation.
+Refer to [MudBlazor Customization](https://mudblazor.com/customization/overview#variables) for theming documentation.
 You can change it in the [MainLayout](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Shared/MainLayout.razor#L7)
 
 #### Common Issues
