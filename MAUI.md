@@ -18,7 +18,7 @@ dotnet restore
 3. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/App.xaml.cs#L12)
 
 #### UI Components
-Refer to [MudBlazor](https://mudblazor.com/) for components documentation.
+Refer to [MudBlazor](https://mudblazor.com/docs/overview) for components documentation.
 
 #### Theme
 Refer to [MudBlazor Customization](https://mudblazor.com/customization/overview#variables) for theming documentation.
