@@ -1,3 +1,10 @@
+# Documentation
+
+## Requirements
+- **dotnet 6.0**, You can use [Visual Studio 2022 17.3 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-6.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/) or your preferred database engine (Required)
+- [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optinal)
+
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters
