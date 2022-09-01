@@ -1,19 +1,24 @@
 ![MobileChat Icon](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/icon.png)
 
-# About
-MAUI Client with ASP.NET SignalR Server.
-
-Self-host chatting solution with cross-platform client application.
-
 # Documentation
 
-## Section
 ### Client
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/MAUI)
 ### Server
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/ASP.NET-Server)
 ### Deployment 
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/Deploy)
+
+# About
+MAUI Client with ASP.NET SignalR Server.
+
+Self-host chatting solution with cross-platform client application.
+
+## Supported Platforms
+- Windows 7 or higher
+- macOS 11 or higher
+- Android 7.0 (API 24) or higher
+- iOS 14 or higher
 
 # Showcase
 
