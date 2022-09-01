@@ -17,7 +17,7 @@ Self-host chatting solution with cross-platform client application.
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/MAUI)
 ## Server
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/ASP.NET-Server)
-### Deployment 
+## Deployment 
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/Deploy)
 
 # Showcase
