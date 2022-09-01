@@ -14,11 +14,11 @@ Self-host chatting solution with cross-platform client application.
 # Documentation
 
 ## Client
-Find everything you need to get started at the [Wiki](https://github.com/jihadkhawaja/MobileChat/wiki/MAUI)
+[Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/MAUI)
 ## Server
-Find everything you need to get started at the [Wiki](https://github.com/jihadkhawaja/MobileChat/wiki/ASP.NET-Server)
+[Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/ASP.NET-Server)
 ### Deployment 
-Find everything you need to get started at the [Wiki](https://github.com/jihadkhawaja/MobileChat/wiki/Deploy)
+[Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/Deploy)
 
 # Showcase
 
