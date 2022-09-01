@@ -1,4 +1,4 @@
-![Xamarin Chat SignalR Icon](docs/icon.png)
+![MobileChat Icon](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/icon.png)
 
 # About
 MAUI Client with ASP.NET SignalR Server.
@@ -23,26 +23,16 @@ Find everything you need to get started at the [Wiki](https://github.com/jihadkh
 # Showcase
 
 ## Windows
-![Xamarin Chat SignalR Icon](docs/mobilechat_1_auth.png)
-![Xamarin Chat SignalR Icon](docs/mobilechat_1_friends.png)
-![Xamarin Chat SignalR Icon](docs/mobilechat_1_channels.png)
-![Xamarin Chat SignalR Icon](docs/mobilechat_1_channel.png)
+![mobilechat_1_auth](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/mobilechat_1_auth.png)
+![mobilechat_1_friends](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/mobilechat_1_friends.png)
+![mobilechat_1_channels](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/mobilechat_1_channels.png)
+![mobilechat_1_channel](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/mobilechat_1_channel.png)
 
 ## Android
-![Xamarin Chat SignalR Icon](docs/mobilechat_android.png)
+![mobilechat_android](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/mobilechat_android.png)
 
 ### Contribution
 Feel free to fork and **contribute** or **open an issue**. All contributions are welcome!
 
 ### Community
 Join the [Discord server](https://discord.gg/9KMAM2RKVC) to get updates, ask questions or send a feedback.
-
-#### Sponsors
-
-<div>
-    <a href="https://www.jetbrains.com/" align="right"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" class="logo-footer" width="72" align="left">
-    <a>
-    <br/>
-        
-Special thanks to [JetBrains](https://jb.gg/OpenSourceSupport) for supporting us with open-source licenses for their IDEs. </a>
-</div>
