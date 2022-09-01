@@ -5,6 +5,14 @@
 - [PostgreSQL (Npgsql)](https://www.postgresql.org/) or your preferred database engine (Required)
 - [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optinal)
 
+## Usage
+### Solution (.sln)
+- Inside the solution apply this command in the developer console in Visual Studio when you first launch the project
+```
+dotnet restore
+```
+- Set multiple project startup by right clicking the solution and then properties and select multiple startup project. Select MobileChat.MAUI and MobileChat.Server to start, Position the MobileChat.Server above MobileChat.MAUI to start before it.
+
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters
