@@ -6,7 +6,7 @@
 
 ## Usage
 ### Solution (.sln)
-- Inside the solution apply this command in the developer console in Visual Studio when you first launch the project
+- Inside the solution apply this command in the developer console in Visual Studio when you first launch the project or in a terminal inside project **src** root folder.
 ```
 dotnet restore
 ```
