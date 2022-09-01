@@ -4,6 +4,12 @@
 - **dotnet 6.0**, You can use [Visual Studio 2022 17.3 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-6.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - .NET Multi-platform App UI development (MAUI) workload
 
+## Supported Platforms
+- Windows 7 or higher
+- macOS 11 or higher
+- Android 7.0 (API 24) or higher
+- iOS 14 or higher
+
 ## Usage
 ### Solution (.sln)
 - Inside the solution apply this command in the developer console in Visual Studio when you first launch the project or in a terminal inside project **src** folder root.
