@@ -1,12 +1,10 @@
-# Documentation
+# Server
 
-## Server
-
-### Docker
- ##### Customizations
+## Docker
+ ### Customizations
  To change ports you can edit them in docker-compose.yaml file.
 
-##### To run docker
+### To run docker
 - Open [docker-compose.yaml](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.Server/docker-compose.yaml#L9) file in MobileChat.Server directory and edit POSTGRES_PASSWORD
 - Change DefaultConnection **Server** value in **appsettings.json** to postgres
 ```
