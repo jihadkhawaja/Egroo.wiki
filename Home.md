@@ -1,6 +1,6 @@
 ![MobileChat Icon](https://raw.githubusercontent.com/jihadkhawaja/MobileChat/development-maui/docs/icon.png)
 
-# Documentation
+# Documentations
 
 ### Client
 [Documentation](https://github.com/jihadkhawaja/MobileChat/wiki/MAUI)
