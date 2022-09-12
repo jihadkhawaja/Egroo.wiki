@@ -20,7 +20,7 @@ dotnet restore
 
 ### Client
 1. Install the MAUI preview package when installing the Visual Studio 2022 Preview
-2. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/App.xaml.cs#L12)
+2. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/MauiProgram.cs#L18)
 
 #### UI Components
 Refer to [MudBlazor docs](https://mudblazor.com/docs/overview) for components documentation.
