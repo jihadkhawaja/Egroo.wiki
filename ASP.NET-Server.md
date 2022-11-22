@@ -6,6 +6,9 @@
 - [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported soon (Required)
 - [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optional)
 
+## Dependencies
+- [MobileChat Server](https://github.com/jihadkhawaja/mobilechat.server) NuGet Package
+
 ## Usage
 ### Solution (.sln)
 - Inside the solution apply this command in the developer console in Visual Studio when you first launch the project or in a terminal inside project **src** folder root.
