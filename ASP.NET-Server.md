@@ -51,7 +51,7 @@ dotnet restore
     "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=mobilechatdb;"
   },
   "Secrets": {
-    "Jwt": "your-token-key-here-not-less-than-16-characters"
+    "Jwt": "your-secret-key-here-not-less-than-16-characters"
   }
 }
 ```
