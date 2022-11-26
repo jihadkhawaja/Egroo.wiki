@@ -1,9 +1,9 @@
 # Documentation
 
 ## Requirements
-- **dotnet 6.0**, You can use [Visual Studio 2022 17.3 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-6.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
+- **dotnet 7.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-7.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - **ASP.NET and web development** workload
-- [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported soon (Required)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported in future releases (Required)
 - [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optional)
 
 ## Dependencies
