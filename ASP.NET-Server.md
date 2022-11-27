@@ -3,8 +3,8 @@
 ## Requirements
 - **dotnet 7.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-7.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - **ASP.NET and web development** workload
-- [PostgreSQL (Npgsql)](https://www.postgresql.org/), more will be supported in future releases (Required)
-- [pgAdmin](https://www.pgadmin.org/) to view and edit the PostgreSQL database (optional)
+- [PostgreSQL (Npgsql)](https://www.postgresql.org/) Or [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Required)
+- [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
 
 ## Dependencies
 - [MobileChat Server](https://github.com/jihadkhawaja/mobilechat.server) NuGet Package
@@ -19,7 +19,8 @@ dotnet restore
 
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
-- Paste these into **appsettings.json** and configure your connection parameters
+- Paste these into **appsettings.json** and configure your connection parameters.
+If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddMobileChatServices(...).
 ```
 {
   "Logging": {
