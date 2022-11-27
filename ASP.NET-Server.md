@@ -77,9 +77,17 @@ dotnet restore
 ```
 Add-Migration [your migration name]
 ```
+Or CLI
+```
+dotnet ef migrations add init
+```
 4. Updating the database is automated from the code but you can test it manually
 ```
 Update-Database
+```
+Or CLI
+```
+dotnet ef database update
 ```
 #### Common Issues
 - If your database is setup correctly you should find the database along with your models tables added to it.
