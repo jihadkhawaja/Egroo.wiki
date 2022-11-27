@@ -75,6 +75,7 @@ dotnet restore
 2. Set your database connection strings in **appsettings.json** and **appsettings.Development.json**
 3. Test your database connection, in the Package Manager Console (Ctrl+`)
 ```
+//in case you don't have any migrations
 Add-Migration [your migration name]
 ```
 4. Updating the database is automated from the code but you can test it manually
