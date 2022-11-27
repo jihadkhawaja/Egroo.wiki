@@ -20,6 +20,7 @@ dotnet restore
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters.
+
 If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddMobileChatServices(...).
 ```
 {
