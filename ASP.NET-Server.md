@@ -83,7 +83,7 @@ Or CLI
 ```
 dotnet ef migrations add init
 ```
-4. Updating the database is automated from the code but you can test it manually
+4. Updating the database can be automated by setting autoMigrateDatabase param to true in the Server Program.cs or you can do it manually using
 ```
 Update-Database
 ```
