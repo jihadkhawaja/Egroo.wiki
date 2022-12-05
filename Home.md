@@ -21,7 +21,7 @@ Self-host chatting solution with cross-platform client application.
 - iOS 14 or higher
 
 ## WASM Supported Platforms
-- Can be deployed to any website that supports WebAssembly
+- Can be deployed to any browser that supports WebAssembly
 
 # Showcase
 
