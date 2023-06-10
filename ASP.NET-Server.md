@@ -22,6 +22,8 @@ dotnet restore
 - Paste these into **appsettings.json** and configure your connection parameters.
 
 If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddMobileChatServices(...).
+
+The JWT Secret key should be a minimum of 128 bits i.e. (16 bytes)
 ```
 {
   "Logging": {
