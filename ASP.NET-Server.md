@@ -55,7 +55,7 @@ The JWT Secret key should be a minimum of 128 bits i.e. (16 bytes)
     "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=mobilechatdb;"
   },
   "Secrets": {
-    "Jwt": "your-secret-key-here-not-less-than-16-characters"
+    "Jwt": "your-secret-key-here-not-less-than-32-characters"
   }
 }
 ```
