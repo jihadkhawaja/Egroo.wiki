@@ -34,4 +34,4 @@ You can change it in the [MainLayout](https://github.com/jihadkhawaja/MobileChat
 
 #### Common Issues
 - If you couldn't deploy the application make you sure you uninstall the old one and then try again and check the deploy option in the build configuration manager.
-- Can't connect on the Android emulator device? Make sure you use your **IPv4 address** instead of "localhost" on the **Server** (launchSettings.json -> applicationUrl) and **Client** (App.cs -> hubConnectionURL) and **android:usesCleartextTraffic="true"** exist in your android manifest.xml [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Platforms/Android/AndroidManifest.xml#L4)
+- Can't connect on the Android emulator device? Make sure you use your **IPv4 address** instead of "localhost" on the **Server** (launchSettings.json -> applicationUrl) and **Client** (Source.cs -> hubConnectionURL) and **android:usesCleartextTraffic="true"** exist in your android manifest.xml [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Platforms/Android/AndroidManifest.xml#L4)
