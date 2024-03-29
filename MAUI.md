@@ -17,6 +17,7 @@
 ### Solution (.sln)
 - Inside the solution apply this command in the developer console in Visual Studio when you first launch the project or in a terminal inside project **src** folder root.
 ```
+dotnet workload restore
 dotnet restore
 ```
 - Set multiple project startup by right clicking the solution and then properties and select multiple startup project. Select MobileChat.MAUI and MobileChat.Server to start, Position the MobileChat.Server above MobileChat.MAUI to start before it.
