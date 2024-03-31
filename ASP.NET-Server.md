@@ -7,7 +7,7 @@
 - [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
 
 ## Dependencies
-- [MobileChat Server](https://github.com/jihadkhawaja/mobilechat.server) NuGet Package
+- [MobileChat Server](https://www.nuget.org/packages/jihadkhawaja.mobilechat.server) NuGet Package
 
 ## Usage
 ### Solution (.sln)
