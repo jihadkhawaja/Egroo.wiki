@@ -5,7 +5,7 @@
 - **.NET Multi-platform App UI development (MAUI)** workload
 
 ## Dependencies
-- [MobileChat Client](https://github.com/jihadkhawaja/mobilechat.client) NuGet Package
+- [MobileChat Client](https://www.nuget.org/packages/jihadkhawaja.mobilechat.client) NuGet Package
 
 ## Supported Platforms
 - Windows 7 or higher
