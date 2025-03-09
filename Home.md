@@ -1,11 +1,11 @@
 # Documentations
 
 ### Client
-[Documentation](https://github.com/jihadkhawaja/Egroo/wiki/MAUI)
+[MAUI Documentation](https://github.com/jihadkhawaja/Egroo/wiki/MAUI)
 ### Server
-[Documentation](https://github.com/jihadkhawaja/Egroo/wiki/ASP.NET-Server)
+[ASP.NET Web API Documentation](https://github.com/jihadkhawaja/Egroo/wiki/ASP.NET-Server)
 ### Deployment 
-[Documentation](https://github.com/jihadkhawaja/Egroo/wiki/Deploy)
+[Docker Documentation](https://github.com/jihadkhawaja/Egroo/wiki/Deploy)
 
 ### Contribution
 Feel free to fork and **contribute** or **open an issue**. All contributions are welcome!
