@@ -1,7 +1,7 @@
 # Documentation
 
 ## Requirements
-- **dotnet 7.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-7.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
+- **dotnet 8.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-8.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - **.NET Multi-platform App UI development (MAUI)** workload
 
 ## Dependencies
