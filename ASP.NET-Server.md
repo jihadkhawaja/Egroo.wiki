@@ -1,7 +1,7 @@
 # Documentation
 
 ## Requirements
-- **dotnet 7.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-7.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
+- **dotnet 8.0**, You can use [Visual Studio 2022 17.4 or higher](https://visualstudio.microsoft.com/downloads/) or install [dotnet-8.0 SDK and runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and use your favorite editor like [Visual Studio Code](https://code.visualstudio.com/) (Required)
 - **ASP.NET and web development** workload
 - [PostgreSQL (Npgsql)](https://www.postgresql.org/) Or [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Required)
 - [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
