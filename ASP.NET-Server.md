@@ -7,7 +7,7 @@
 - [pgAdmin](https://www.pgadmin.org/) Or [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) to view and edit the database (optional)
 
 ## Dependencies
-- [MobileChat Server](https://www.nuget.org/packages/jihadkhawaja.mobilechat.server) NuGet Package
+- [Egroo Server](Egroohttps://www.nuget.org/packages/jihadkhawaja.chat.server) NuGet Package
 
 ## Usage
 ### Solution (.sln)
@@ -15,13 +15,13 @@
 ```
 dotnet restore
 ```
-- Set multiple project startup by right clicking the solution and then properties and select multiple startup project. Select MobileChat.MAUI and MobileChat.Server to start, Position the MobileChat.Server above MobileChat.MAUI to start before it.
+- Set multiple project startup by right clicking the solution and then properties and select multiple startup project. Select Egroo.MAUI and Egroo.Server to start, Position the Egroo.Server above Egroo.MAUI to start before it.
 
 ### Server
 1. Create **appsettings.json** (Production) and **appsettings.Development.json** (Development) files in the server project root then set the "Build Action" to "Content" and "Copy to Output Directory" to "Copy if newer" for each file.
 - Paste these into **appsettings.json** and configure your connection parameters.
 
-If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddMobileChatServices(...).
+If you're using Sql Server your appropriate connection strings and select SqlServer instead of Postgres in Program.cs in services.AddEgrooServices(...).
 
 The JWT Secret key should be a minimum of 128 bits i.e. (16 bytes)
 ```
@@ -52,12 +52,17 @@ The JWT Secret key should be a minimum of 128 bits i.e. (16 bytes)
     ]
   },
   "ConnectionStrings": {
-    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=mobilechatdb;"
+    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=egroodb;"
   },
   "Secrets": {
     "Jwt": "your-secret-key-here-not-less-than-32-characters"
+  },
+  "Encryption": {
+    "Key": "Your32CharLongEncryptionKeyHere1",
+    "IV": "Your16CharLongIV"
   }
 }
+
 ```
 - Paste these into **appsettings.Development.json** and configure your connection parameters
 ```
@@ -71,7 +76,7 @@ The JWT Secret key should be a minimum of 128 bits i.e. (16 bytes)
     }
   },
   "ConnectionStrings": {
-    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=mobilechatdb;"
+    "DefaultConnection": "Server=localhost;Port=5432;User Id=postgres;Password=yourpassowrd;Database=Egroodb;"
   }
 }
 
