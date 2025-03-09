@@ -5,7 +5,7 @@
 - **.NET Multi-platform App UI development (MAUI)** workload
 
 ## Dependencies
-- [MobileChat Client](https://www.nuget.org/packages/jihadkhawaja.mobilechat.client) NuGet Package
+- [Egroo Client](https://www.nuget.org/packages/jihadkhawaja.chat.client) NuGet Package
 
 ## Supported Platforms
 - Windows 7 or higher
@@ -20,19 +20,14 @@
 dotnet workload restore
 dotnet restore
 ```
-- Set multiple project startup by right clicking the solution and then properties and select multiple startup project. Select MobileChat.MAUI and MobileChat.Server to start, Position the MobileChat.Server above MobileChat.MAUI to start before it.
 
-### Client
-1. Install the MAUI preview package when installing the Visual Studio 2022 Preview
-2. Set the Hub Connection URL [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/MauiProgram.cs#L18)
-
-#### UI Components
+### UI Components
 Refer to [MudBlazor docs](https://mudblazor.com/docs/overview) for components documentation.
 
 #### Theme
 Refer to [MudBlazor customization](https://mudblazor.com/customization/overview#variables) for theming documentation.
-You can change it in the [MainLayout](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Shared/MainLayout.razor#L7)
+You can change it in the [MainLayout](https://github.com/jihadkhawaja/Egroo/blob/dfde04488204e7e48fd0271986dc1b84b1277a1e/src/Egroo.UI/Constants/Theme.cs#L5)
 
 #### Common Issues
 - If you couldn't deploy the application make you sure you uninstall the old one and then try again and check the deploy option in the build configuration manager.
-- Can't connect on the Android emulator device? Make sure you use your **IPv4 address** instead of "localhost" on the **Server** (launchSettings.json -> applicationUrl) and **Client** ([Source.cs](https://github.com/jihadkhawaja/MobileChat/blob/main/src/MobileChat.UI/Constants/Source.cs) -> HubConnectionURL) and **android:usesCleartextTraffic="true"** exist in your android manifest.xml [here](https://github.com/jihadkhawaja/MobileChat/blob/development-maui/src/MobileChat.MAUI/Platforms/Android/AndroidManifest.xml#L4)
+- Can't connect on the Android emulator device? Make sure you use your **IPv4 address** instead of "localhost" on the **Server** (launchSettings.json -> applicationUrl) and **Client** ([Source.cs](https://github.com/jihadkhawaja/Egroo/blob/main/src/Egroo.UI/Constants/Source.cs) -> HubConnectionURL) and **android:usesCleartextTraffic="true"** exist in your android manifest.xml [here](https://github.com/jihadkhawaja/Egroo/blob/development-maui/src/Egroo.MAUI/Platforms/Android/AndroidManifest.xml#L4)
