@@ -100,7 +100,3 @@
     ```
     dotnet ef database update
     ```
-
-### Common Issues
-- If your database is set up correctly, you should find the database along with your models' tables added to it.
-- If your database is not updating, delete your old database and try again. Otherwise, open an issue.
